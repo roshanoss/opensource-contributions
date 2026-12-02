@@ -13,7 +13,7 @@ import { allPullRequests, pullDetail, repoLanguage } from './github.js';
 import { parseFrontmatter } from './frontmatter.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const USER = process.env.GH_USER || 'roshaninfordham';
+const USER = process.env.GH_USER || 'roshanoss';
 
 /** Walk contributions/<org>/<repo>/<number>-<slug>/README.md for metadata. */
 async function readWriteups() {
