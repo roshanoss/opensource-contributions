@@ -49,4 +49,4 @@ than the number is worth.
 
 My own open-source projects are described in [projects/](projects/).
 
-*Last synced 2026-11-24.*
+*Last synced 2026-12-02.*
