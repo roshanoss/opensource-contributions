@@ -27,4 +27,4 @@ Monorepo for the openagent* family: small, focused, zero-dependency packages for
 
 JavaScript · 0★ · updated 2026-12-02
 
-*Last synced 2026-12-04.*
+*Last synced 2026-12-05.*
