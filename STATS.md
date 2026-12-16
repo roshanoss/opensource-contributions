@@ -7,8 +7,8 @@ Generated from `data/contributions.json`. Do not edit by hand — run `npm run b
 | | |
 |---|---|
 | Contributions | 11 |
-| Merged | 5 |
-| Open | 5 |
+| Merged | 7 |
+| Open | 3 |
 | Closed unmerged | 1 |
 | Projects | 5 |
 | Lines added | 1,653 |
@@ -20,10 +20,10 @@ Generated from `data/contributions.json`. Do not edit by hand — run `npm run b
 | Date | Project | Contribution | Category | Size | Status | PR |
 |---|---|---|---|---|---|---|
 | 2026-09-22 | [google/artemis](https://github.com/google/artemis) | [fix(mcp): stop interpolating notification text into AppleScript/PowerShell](contributions/google/artemis/149-fix-mcp-stop-interpolating-notification-text-into-applescrip) | security | +142/-9 | `open` | [#149](https://github.com/google/artemis/pull/149) |
-| 2026-08-27 | [roboflow/roboflow-python](https://github.com/roboflow/roboflow-python) | [fix: explain why a legacy YOLO checkpoint fails to unpickle](contributions/roboflow/roboflow-python/523-explain-why-a-legacy-yolo-checkpoint-fails-to-unpickle) | error handling | +50/-1 | `open` | [#523](https://github.com/roboflow/roboflow-python/pull/523) |
+| 2026-08-27 | [roboflow/roboflow-python](https://github.com/roboflow/roboflow-python) | [fix: explain why a legacy YOLO checkpoint fails to unpickle](contributions/roboflow/roboflow-python/523-explain-why-a-legacy-yolo-checkpoint-fails-to-unpickle) | error handling | +50/-1 | `merged` | [#523](https://github.com/roboflow/roboflow-python/pull/523) |
 | 2026-08-27 | [roboflow/roboflow-python](https://github.com/roboflow/roboflow-python) | [fix: rewrite the test split path for yolov5 and yolov7 downloads](contributions/roboflow/roboflow-python/522-rewrite-the-test-split-path-for-yolov5-and-yolov7-downloads) | correctness | +49/-0 | `open` | [#522](https://github.com/roboflow/roboflow-python/pull/522) |
 | 2026-08-27 | [roboflow/maestro](https://github.com/roboflow/maestro) | [fix: pass an explicit factor to smart_resize for Qwen2.5-VL](contributions/roboflow/maestro/241-pass-an-explicit-factor-to-smart-resize-for-qwen25-vl) | dependency management | +130/-1 | `open` | [#241](https://github.com/roboflow/maestro/pull/241) |
-| 2026-08-27 | [roboflow/roboflow-python](https://github.com/roboflow/roboflow-python) | [docs: give the Quickstart and Changelog nav entries real pages](contributions/roboflow/roboflow-python/521-give-the-quickstart-and-changelog-nav-entries-real-pages) | developer experience | +8/-0 | `open` | [#521](https://github.com/roboflow/roboflow-python/pull/521) |
+| 2026-08-27 | [roboflow/roboflow-python](https://github.com/roboflow/roboflow-python) | [docs: give the Quickstart and Changelog nav entries real pages](contributions/roboflow/roboflow-python/521-give-the-quickstart-and-changelog-nav-entries-real-pages) | developer experience | +8/-0 | `merged` | [#521](https://github.com/roboflow/roboflow-python/pull/521) |
 | 2026-08-27 | [roboflow/rf-detr](https://github.com/roboflow/rf-detr) | [docs: match documented dev setup and test commands to CI](contributions/roboflow/rf-detr/1407-match-documented-dev-setup-and-test-commands-to-ci) | developer experience | +17/-7 | `merged` | [#1407](https://github.com/roboflow/rf-detr/pull/1407) |
 | 2026-08-27 | [roboflow/supervision](https://github.com/roboflow/supervision) | [fix(detection): merge InferenceSlicer results in source slice order](contributions/roboflow/supervision/2517-merge-inferenceslicer-results-in-source-slice-order) | concurrency | +165/-13 | `merged` | [#2517](https://github.com/roboflow/supervision/pull/2517) |
 | 2026-08-23 | [ray-project/ray](https://github.com/ray-project/ray) | [\[Core\]\[Jobs\] Use the worker-local GCS client in JobSupervisor](contributions/ray-project/ray/65686-core-jobs-use-the-worker-local-gcs-client-in-jobsupervisor) | distributed systems | +43/-8 | `merged` | [#65686](https://github.com/ray-project/ray/pull/65686) |
@@ -49,4 +49,4 @@ than the number is worth.
 
 My own open-source projects are described in [projects/](projects/).
 
-*Last synced 2026-12-05.*
+*Last synced 2026-12-16.*
